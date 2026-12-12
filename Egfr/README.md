@@ -59,7 +59,7 @@ report that similarity alongside the prediction.
 
 ## What I found
 
-Write your paragraph here, between the triple quotes. Replace this text completely.
+I found that my model predicts EGFR from structure. On a random split it scored R^2 =0.695 but on the scaffold split it dropped to R^2 =0.326. I will give 0.326 to a medicinal chemist because that one is the one that will predict whether the model can work on things it has not seen before. The Scrambled-label check gave R^2= 0.326 confirming that the model learned a real pattern. Error rise as similarity to the training set fell from 0.64log units at similarity 0.6 to 1.0 up to 0.89 below 0.4, so i would not trust predictions below about 0.6 .
 
 ## Limitations
 
